@@ -441,7 +441,7 @@ function taskColor(t){
  if(!t.due)return "green";
  const due=parse(t.due);
  const days=diff(due,today);
- if(days===0)return "red";
+ if(days<=0)return "red";
  if(days<=3)return "yellow";
  return "green";
 }
